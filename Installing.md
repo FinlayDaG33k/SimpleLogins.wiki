@@ -1,6 +1,3 @@
-In order to install, go to the `install.php` file in `/simplelogins` on your webserver.
-So for example `http://localhost/simplelogins/install.php`.
+In order to install, drop the folder `simplelogins` somewhere on your `www` folder (for example /var/www/libs/simplelogins`)
 
-Next, fill out the form.
-
-After the installer did it's job, you're pretty much all set!
+Then, just call the classes like you normally would.
